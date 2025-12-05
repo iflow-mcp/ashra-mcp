@@ -1,5 +1,5 @@
 {
-  "name": "ashra-mcp",
+  "name": "@iflow-mcp/ashra-mcp",
   "version": "1.0.0",
   "type": "module",
   "bin": {
